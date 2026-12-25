@@ -18,14 +18,22 @@ Managed end-to-end content for the corporate Instagram account [@magellaniccloud
 ### Motivity Labs
 Managed content for [@motivitylabsinc](https://www.instagram.com/motivitylabsinc), including story strategy for the AWS workshop and Birthday Bash rewards and recognition stories.
 
-### EliteBridge Overseas
-Created freelance content for study-abroad audiences, including UK and Germany-focused social media content.
+### [EliteBridge Overseas](https://elitebridgeoverseas.com)
+Study-abroad consultancy content created for students exploring international education, including UK and Germany-focused social media. I developed freelance posts and short-form ideas that explain destinations, courses and application steps in a simple, student-friendly way, keeping the tone aspirational while making each message easy to act on.
 
-### MediaWagon
-Delivered freelance content and creative work in 2026, supporting brand storytelling across digital and social platforms.
+- 🌐 Website: [elitebridgeoverseas.com](https://elitebridgeoverseas.com)
+- 📸 Instagram: [@elitebridgeoverseas](https://www.instagram.com/elitebridgeoverseas)
+
+### [MediaWagon](https://mediawagon.in)
+Freelance content and creative work delivered in 2026, supporting brand storytelling across digital and social platforms. My contribution focused on turning campaign ideas into scroll-stopping posts, stories and short-form content with clear copy and a consistent brand voice.
+
+- 🌐 Website: [mediawagon.in](https://mediawagon.in)
+- 📸 Instagram: [@mediawagon](https://www.instagram.com/mediawagon)
 
 ### SED — Student Education Diagnostics India
-Managed school franchise social media pages, communicated directly with franchise stakeholders, and developed tailored content strategies and posting plans for each audience.
+Managed school franchise social media pages for SED, communicating directly with franchise stakeholders and developing tailored content strategies and posting plans for each school audience. Content balanced parent-focused information, school activities and admissions messaging so every page stayed active, local and recognisable.
+
+- 📸 Instagram: [@sed.ind](https://www.instagram.com/sed.ind)
 
 ## At a glance
 
